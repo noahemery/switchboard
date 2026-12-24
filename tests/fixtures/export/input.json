@@ -1,0 +1,170 @@
+{
+  "user": { "name": "Demo Student" },
+  "settings": {
+    "tz": "America/Chicago",
+    "wake": "07:00",
+    "bedTarget": "23:00",
+    "dayEnd": "22:30",
+    "drive": "steady",
+    "areas": [
+      { "key": "school", "label": "School" },
+      { "key": "work", "label": "Work", "color": "#7a4fb5" }
+    ],
+    "rules": ["Lunch at noon."],
+    "priorities": ["School first"],
+    "reading": { "kind": "bible", "book": "James" },
+    "nudges": false,
+    "calendarIds": ["primary"]
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "title": "Essay draft",
+      "area": "school",
+      "estimateMin": 60,
+      "due": "2026-10-09",
+      "high": true,
+      "note": "Outline first",
+      "kind": "work",
+      "doneAt": null,
+      "createdAt": "2026-10-01T12:00:00.000Z"
+    },
+    {
+      "id": "t2",
+      "title": "Timesheet",
+      "area": "work",
+      "estimateMin": null,
+      "due": null,
+      "high": false,
+      "note": null,
+      "kind": "personal",
+      "doneAt": "2026-10-04T20:00:00.000Z",
+      "createdAt": "2026-10-02T12:00:00.000Z"
+    }
+  ],
+  "resumeNotes": [
+    { "area": "school", "note": "Next: intro paragraph", "updatedAt": "2026-10-04T22:00:00.000Z" }
+  ],
+  "plans": [
+    {
+      "date": "2026-10-04",
+      "version": 2,
+      "model": "mock",
+      "createdAt": "2026-10-04T11:45:00.000Z",
+      "plan": {
+        "headline": "Essay day",
+        "top3": ["Essay draft"],
+        "blocks": [
+          {
+            "start": "07:00",
+            "end": "07:30",
+            "title": "Breakfast",
+            "area": "personal",
+            "kind": "meal",
+            "taskId": null,
+            "reason": ""
+          },
+          {
+            "start": "09:00",
+            "end": "10:00",
+            "title": "Essay draft",
+            "area": "school",
+            "kind": "task",
+            "taskId": "t1",
+            "reason": "Due Friday"
+          },
+          {
+            "start": "10:00",
+            "end": "11:00",
+            "title": "Timesheet",
+            "area": "work",
+            "kind": "task",
+            "taskId": "t2",
+            "reason": ""
+          },
+          {
+            "start": "13:00",
+            "end": "14:00",
+            "title": "Reading",
+            "area": "school",
+            "kind": "task",
+            "taskId": null,
+            "reason": ""
+          }
+        ],
+        "headsUp": ["Exam Friday"],
+        "learned": [],
+        "reading": { "reference": "James 1:1", "text": "...", "explanation": "..." }
+      }
+    },
+    {
+      "date": "2026-10-05",
+      "version": 1,
+      "model": "mock",
+      "createdAt": "2026-10-05T11:45:00.000Z",
+      "plan": {
+        "headline": "Light day",
+        "top3": [],
+        "blocks": [
+          {
+            "start": "09:00",
+            "end": "10:00",
+            "title": "Study",
+            "area": "school",
+            "kind": "task",
+            "taskId": null,
+            "reason": ""
+          }
+        ],
+        "headsUp": [],
+        "learned": [],
+        "reading": null
+      }
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-10-03",
+      "body": { "sleepMin": 395, "charge": 55 },
+      "energy": 2,
+      "notes": "Tired, \"long\" day"
+    },
+    {
+      "date": "2026-10-04",
+      "gate": { "checks": ["06:40", "06:41"], "body": "saved", "doneAt": "06:45" },
+      "body": {
+        "sleepMin": 412,
+        "bed": "00:14",
+        "wake": "06:05",
+        "steps": 8123,
+        "hrv": 48,
+        "rhr": 57,
+        "charge": 62,
+        "alarm": { "rang": "06:00", "snoozes": 1 }
+      },
+      "outcomes": {
+        "1": { "status": "done", "at": "2026-10-04T15:00:00.000Z" },
+        "2": { "status": "partial" },
+        "3": { "status": "skipped", "reason": "Too tired" }
+      },
+      "reflection": { "What went well today?": "Got the essay started" },
+      "energy": 4,
+      "bedtime": "23:30",
+      "notes": "Good focus, then a slump",
+      "experiment": "Phone in the kitchen",
+      "entries": [
+        {
+          "title": "Called home",
+          "start": "18:00",
+          "end": "18:30",
+          "area": "personal",
+          "at": "2026-10-04T23:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-06",
+      "planNote": "Leave work at 6:30"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "headline": "Classes and a shift today. Knock out the problem set before lunch.",
+  "top3": ["Calculus problem set 6", "Chemistry lab report draft", "Pick up groceries"],
+  "blocks": [
+    {
+      "start": "07:00",
+      "end": "07:45",
+      "title": "Wake up and breakfast",
+      "area": "personal",
+      "kind": "routine",
+      "taskId": null,
+      "reason": "Fuel before class."
+    },
+    {
+      "start": "08:00",
+      "end": "08:50",
+      "title": "Calculus problem set 6",
+      "area": "school",
+      "kind": "task",
+      "taskId": "task-pset",
+      "reason": "High priority, freshest hour."
+    },
+    {
+      "start": "09:00",
+      "end": "09:50",
+      "title": "Calculus II",
+      "area": "school",
+      "kind": "fixed",
+      "taskId": null,
+      "reason": "Calendar event."
+    },
+    {
+      "start": "10:00",
+      "end": "10:40",
+      "title": "Calculus problem set 6",
+      "area": "school",
+      "kind": "task",
+      "taskId": "task-pset",
+      "reason": "Finish while the lecture is fresh."
+    },
+    {
+      "start": "11:00",
+      "end": "12:15",
+      "title": "Chemistry Lecture",
+      "area": "school",
+      "kind": "fixed",
+      "taskId": null,
+      "reason": "Calendar event."
+    },
+    {
+      "start": "12:15",
+      "end": "13:00",
+      "title": "Lunch",
+      "area": "personal",
+      "kind": "meal",
+      "taskId": null,
+      "reason": "Meals are never cut."
+    },
+    {
+      "start": "13:00",
+      "end": "13:45",
+      "title": "Chemistry lab report draft",
+      "area": "school",
+      "kind": "task",
+      "taskId": "task-lab",
+      "reason": "Gap before your shift."
+    },
+    {
+      "start": "14:00",
+      "end": "17:00",
+      "title": "Library Shift",
+      "area": "work",
+      "kind": "fixed",
+      "taskId": null,
+      "reason": "Calendar event."
+    },
+    {
+      "start": "17:15",
+      "end": "17:45",
+      "title": "Pick up groceries",
+      "area": "personal",
+      "kind": "errand",
+      "taskId": "task-groceries",
+      "reason": "On the way home from work."
+    },
+    {
+      "start": "18:00",
+      "end": "18:45",
+      "title": "Dinner",
+      "area": "personal",
+      "kind": "meal",
+      "taskId": null,
+      "reason": "Meals are never cut."
+    },
+    {
+      "start": "19:00",
+      "end": "20:00",
+      "title": "Robotics Club",
+      "area": "clubs",
+      "kind": "fixed",
+      "taskId": null,
+      "reason": "Calendar event."
+    },
+    {
+      "start": "20:15",
+      "end": "21:00",
+      "title": "Buffer and wind down",
+      "area": "personal",
+      "kind": "buffer",
+      "taskId": null,
+      "reason": "Room for anything that ran long."
+    }
+  ],
+  "headsUp": ["Spirit Day on campus today."],
+  "learned": [],
+  "reading": null
+}

@@ -1,0 +1,21 @@
+{
+  "name": "precheck-day",
+  "description": "Thursday classes for the PreCheck errand day.",
+  "tz": "America/New_York",
+  "events": [
+    {
+      "id": "evt-sta",
+      "title": "BIO 210",
+      "start": "09:00",
+      "end": "10:15",
+      "location": "White Hall"
+    },
+    {
+      "id": "evt-ma",
+      "title": "CHE 230",
+      "start": "11:00",
+      "end": "12:15",
+      "location": "CB 110"
+    }
+  ]
+}

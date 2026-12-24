@@ -1,0 +1,179 @@
+{
+  "date": "2026-10-06",
+  "events": [
+    {
+      "id": "ev-bio210",
+      "title": "BIO 210",
+      "start": "2026-10-06T09:30:00-04:00",
+      "end": "2026-10-06T10:45:00-04:00",
+      "allDay": false,
+      "location": "Science Hall 153",
+      "calendarId": "Classes"
+    },
+    {
+      "id": "ev-acme",
+      "title": "Acme",
+      "start": "2026-10-06T12:30:00-04:00",
+      "end": "2026-10-06T17:30:00-04:00",
+      "allDay": false,
+      "location": "Downtown",
+      "calendarId": "Work"
+    },
+    {
+      "id": "ev-robotics",
+      "title": "Robotics Team meeting",
+      "start": "2026-10-06T19:00:00-04:00",
+      "end": "2026-10-06T20:00:00-04:00",
+      "allDay": false,
+      "location": "Engineering 211",
+      "calendarId": "Main"
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "ev-che230-quiz",
+      "title": "CHE 230 Quiz 6",
+      "start": "2026-10-07T10:00:00-04:00",
+      "end": "2026-10-07T10:50:00-04:00",
+      "allDay": false,
+      "calendarId": "Exams"
+    },
+    {
+      "id": "ev-film",
+      "title": "Film Club meeting",
+      "start": "2026-10-08T18:00:00-04:00",
+      "end": "2026-10-08T19:00:00-04:00",
+      "allDay": false,
+      "calendarId": "Main"
+    },
+    {
+      "id": "ev-football",
+      "title": "State Football vs. Tech (TBA)",
+      "start": "2026-10-10T00:00:00-04:00",
+      "end": "2026-10-11T00:00:00-04:00",
+      "allDay": true,
+      "calendarId": "Main"
+    },
+    {
+      "id": "ev-bio210-exam",
+      "title": "BIO 210 Exam 2",
+      "start": "2026-10-13T09:30:00-04:00",
+      "end": "2026-10-13T10:45:00-04:00",
+      "allDay": false,
+      "calendarId": "Exams"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-10-05",
+      "plan": {
+        "headline": "Monday reset.",
+        "top3": ["BIO 210 homework 5", "Gym", "Internship applications (two)"],
+        "blocks": [
+          {
+            "start": "06:30",
+            "end": "08:00",
+            "title": "Gym",
+            "area": "gym",
+            "kind": "routine",
+            "taskId": null,
+            "reason": ""
+          },
+          {
+            "start": "13:00",
+            "end": "14:30",
+            "title": "BIO 210 homework 5",
+            "area": "school",
+            "kind": "task",
+            "taskId": "t-bio210-hw5",
+            "reason": ""
+          },
+          {
+            "start": "20:30",
+            "end": "21:15",
+            "title": "Internship applications (two)",
+            "area": "internships",
+            "kind": "task",
+            "taskId": "t-intern-apps",
+            "reason": ""
+          }
+        ],
+        "headsUp": [],
+        "learned": [],
+        "reading": null
+      },
+      "outcomes": {
+        "0": { "status": "done" },
+        "1": { "status": "partial" },
+        "2": { "status": "skipped", "reason": "Too tired" }
+      },
+      "wakeAt": "06:05",
+      "bedAt": "00:20",
+      "energy": 3,
+      "body": { "sleepMin": 352, "bed": "00:20", "wake": "06:05", "charge": 48 },
+      "alarm": { "rang": "06:00", "up": "06:05", "snoozes": 1 },
+      "notes": "Evening blocks keep slipping."
+    },
+    {
+      "date": "2026-10-04",
+      "plan": {
+        "headline": "Sunday: volunteering and catch up.",
+        "top3": ["Volunteering", "BIO 210 homework 5", "Internship applications (two)"],
+        "blocks": [
+          {
+            "start": "09:30",
+            "end": "10:40",
+            "title": "Volunteering",
+            "area": "personal",
+            "kind": "fixed",
+            "taskId": null,
+            "reason": ""
+          },
+          {
+            "start": "14:00",
+            "end": "15:30",
+            "title": "BIO 210 homework 5",
+            "area": "school",
+            "kind": "task",
+            "taskId": "t-bio210-hw5",
+            "reason": ""
+          },
+          {
+            "start": "20:00",
+            "end": "20:45",
+            "title": "Internship applications (two)",
+            "area": "internships",
+            "kind": "task",
+            "taskId": "t-intern-apps",
+            "reason": ""
+          }
+        ],
+        "headsUp": [],
+        "learned": [],
+        "reading": null
+      },
+      "outcomes": {
+        "1": { "status": "done" },
+        "2": { "status": "skipped", "reason": "Out of time" }
+      },
+      "wakeAt": "07:40",
+      "bedAt": "23:10",
+      "energy": 4,
+      "body": { "sleepMin": 455, "charge": 71 }
+    },
+    { "date": "2026-10-03" }
+  ],
+  "today": {
+    "body": {
+      "sleepMin": 340,
+      "bed": "00:25",
+      "wake": "06:05",
+      "steps": 8123,
+      "hrv": 48,
+      "rhr": 57,
+      "charge": 44
+    },
+    "alarm": { "rang": "06:00", "up": "06:05", "mission": "pushups", "reps": 20, "snoozes": 1 },
+    "bedtimeLastNight": "00:20"
+  }
+}

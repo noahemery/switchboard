@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Offline | Switchboard</title>
+    <style>
+      :root {
+        --bg: #f3f5f8;
+        --surface: #ffffff;
+        --ink: #14213d;
+        --muted: #5f6878;
+        --line: #dce1ea;
+        --accent: #0033a0;
+        --accent-ink: #ffffff;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0e1626;
+          --surface: #162136;
+          --ink: #e6eaf2;
+          --muted: #98a2b6;
+          --line: #26324a;
+          --accent: #7ea2ff;
+          --accent-ink: #0e1626;
+        }
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.45 -apple-system,
+          "Segoe UI",
+          Roboto,
+          Helvetica,
+          Arial,
+          sans-serif;
+        padding: env(safe-area-inset-top, 0) 18px env(safe-area-inset-bottom, 0);
+      }
+      main {
+        max-width: 420px;
+        width: 100%;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 28px 20px 22px;
+        text-align: center;
+      }
+      h1 {
+        font-size: 22px;
+        margin: 0 0 6px;
+      }
+      p {
+        color: var(--muted);
+        margin: 0 0 18px;
+      }
+      button {
+        width: 100%;
+        min-height: 50px;
+        border: 0;
+        border-radius: 14px;
+        background: var(--accent);
+        color: var(--accent-ink);
+        font: inherit;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>You Are Offline</h1>
+      <p>
+        Switchboard needs a connection to load your plan. It reloads on its own when you are back.
+      </p>
+      <button type="button" onclick="location.reload()">Try Again</button>
+    </main>
+    <script>
+      addEventListener("online", () => location.reload());
+    </script>
+  </body>
+</html>

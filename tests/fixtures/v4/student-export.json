@@ -1,0 +1,262 @@
+{
+  "exportedAt": "2026-09-30T03:10:00.000Z",
+  "schema": 4,
+  "profile": {
+    "schema": 4,
+    "settings": {
+      "wakeTime": "06:00",
+      "bedtimeTarget": "22:30",
+      "dayEnd": "23:00",
+      "readingBook": "James",
+      "fkDocUrl": "",
+      "rules": [
+        "Weekdays: wake 6:00, morning run 6:30-7:15. After a night under 6h, shorten the run or move it and say so. Friday's run is the most skippable.",
+        "Travel: walking between campus buildings ~5 min, home to campus 10 min, anywhere to or from work ~20 min by bus. Add travel as its own blocks when locations change.",
+        "Meals: breakfast after the run, lunch, dinner. Monday dinner must happen before 5 PM (rehearsal 5-7). On work days, pack lunch the night before."
+      ]
+    },
+    "resume": {
+      "School": {
+        "note": "BIO 210 HW 4: stuck on question 3.",
+        "at": "2026-09-28T22:00:00.000Z"
+      },
+      "Acme": {
+        "note": "Dashboard: finish the filter panel.",
+        "at": "2026-09-27T20:00:00.000Z"
+      },
+      "Personal": {
+        "note": "",
+        "at": "2026-09-20T20:00:00.000Z"
+      }
+    },
+    "lastVerseRef": "James 1:2-4",
+    "wakeDate": "2026-09-29",
+    "bedtime": {
+      "for": "2026-09-30",
+      "time": "22:45"
+    },
+    "shutdownNote": {
+      "for": "2026-09-30",
+      "text": "Career fair at 1, bring resumes."
+    }
+  },
+  "tasks": [
+    {
+      "id": "t1",
+      "title": "BIO 210 homework 4",
+      "area": "School",
+      "due": "2026-10-01",
+      "est": 90,
+      "high": true,
+      "note": "Questions 3 to 6",
+      "status": "open",
+      "created": "2026-09-25T14:00:00.000Z"
+    },
+    {
+      "id": "t2",
+      "title": "Acme dashboard filters",
+      "area": "Acme",
+      "due": "",
+      "est": 60,
+      "high": false,
+      "note": "",
+      "status": "open",
+      "created": "2026-09-26T14:00:00.000Z"
+    },
+    {
+      "id": "t3",
+      "title": "Call the dentist",
+      "area": "Inbox",
+      "due": "",
+      "est": "15",
+      "high": false,
+      "note": "",
+      "status": "open",
+      "created": "2026-09-27T14:00:00.000Z"
+    },
+    {
+      "id": "t4",
+      "title": "Internship application: Northwind",
+      "area": "Internships",
+      "due": "2026-09-29",
+      "est": 45,
+      "high": false,
+      "note": "",
+      "status": "done",
+      "created": "2026-09-20T14:00:00.000Z",
+      "doneAt": "2026-09-28T19:00:00.000Z"
+    },
+    {
+      "id": "t5",
+      "title": "   ",
+      "area": "School",
+      "status": "open"
+    }
+  ],
+  "plans": [
+    {
+      "id": "2026-09-28",
+      "headline": "Steady Monday.",
+      "top3": ["BIO 210 homework", "Gym", "Acme"],
+      "blocks": [
+        {
+          "start": "06:00",
+          "end": "06:20",
+          "title": "Wake Up + Daily Verse",
+          "area": "Personal",
+          "kind": "routine",
+          "taskId": null,
+          "reason": ""
+        },
+        {
+          "start": "06:30",
+          "end": "08:00",
+          "title": "Gym",
+          "area": "Gym",
+          "kind": "routine",
+          "taskId": null,
+          "reason": ""
+        },
+        {
+          "start": "09:00",
+          "end": "10:15",
+          "title": "BIO 210",
+          "area": "School",
+          "kind": "fixed",
+          "taskId": null,
+          "reason": ""
+        },
+        {
+          "start": "10:30",
+          "end": "12:00",
+          "title": "BIO 210 homework 4",
+          "area": "School",
+          "kind": "task",
+          "taskId": "t1",
+          "reason": ""
+        },
+        {
+          "start": "11:30",
+          "end": "12:30",
+          "title": "Lunch",
+          "area": "Meal",
+          "kind": "meal",
+          "taskId": null,
+          "reason": ""
+        },
+        {
+          "start": "13:00",
+          "end": "17:00",
+          "title": "Acme dashboard filters",
+          "area": "Acme",
+          "kind": "task",
+          "taskId": "t2",
+          "reason": ""
+        }
+      ],
+      "headsUp": ["Exam Friday."],
+      "learned": ["Moved homework to the morning, where you finish more."],
+      "verse": {
+        "reference": "James 1:2-4",
+        "text": "Count it all joy...",
+        "explanation": "Trials build endurance."
+      },
+      "outcome": {
+        "1": {
+          "s": "skipped",
+          "r": "Too tired",
+          "at": "2026-09-28T12:00:00.000Z"
+        },
+        "3": {
+          "s": "partial",
+          "r": ""
+        }
+      },
+      "done": {
+        "0": true,
+        "5": true
+      }
+    },
+    {
+      "id": "2026-09-29",
+      "headline": "Tuesday.",
+      "top3": [],
+      "blocks": [
+        {
+          "start": "06:00",
+          "end": "06:20",
+          "title": "Wake Up + Daily Verse",
+          "area": "Personal",
+          "kind": "routine",
+          "taskId": null,
+          "reason": ""
+        },
+        {
+          "start": "07:00",
+          "end": "08:00",
+          "title": "Mystery",
+          "area": "Personal",
+          "kind": "weird",
+          "taskId": "missing-task",
+          "reason": ""
+        }
+      ],
+      "headsUp": [],
+      "learned": [],
+      "verse": null,
+      "outcome": {},
+      "done": {
+        "0": true
+      }
+    },
+    {
+      "id": "not-a-date",
+      "blocks": []
+    }
+  ],
+  "days": [
+    {
+      "id": "2026-09-28",
+      "wakeAt": "06:04",
+      "bedAt": "23:10",
+      "body": {
+        "sleepMin": 402,
+        "bed": "23:20",
+        "wake": "06:02",
+        "steps": 8123,
+        "hrv": 48,
+        "rhr": 57,
+        "charge": 62,
+        "raw": "sleepmin=402",
+        "at": "2026-09-28T11:00:00.000Z"
+      },
+      "alarm": {
+        "rang": "06:00",
+        "up": "06:04",
+        "mission": "pushups",
+        "reps": 20,
+        "snoozes": 1
+      },
+      "entries": [
+        {
+          "title": "Helped a friend move",
+          "area": "Personal",
+          "start": "18:00",
+          "end": "19:30",
+          "at": "2026-09-28T23:40:00.000Z"
+        }
+      ],
+      "energy": 3,
+      "reflection": {
+        "What went well today?": "Got the homework half done."
+      },
+      "notes": "Tired after the gym.",
+      "experiment": "Gym at 7 instead of 6:30."
+    },
+    {
+      "id": "2026-09-29",
+      "wakeAt": "06:40",
+      "energy": "4"
+    }
+  ]
+}

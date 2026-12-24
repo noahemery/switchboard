@@ -1,0 +1,27 @@
+{
+  "kind": "calendar#events",
+  "etag": "\"p32o9ngmk8ue8o0h\"",
+  "summary": "student@example.edu",
+  "updated": "2026-10-03T14:12:09.481Z",
+  "timeZone": "America/Chicago",
+  "accessRole": "owner",
+  "defaultReminders": [{ "method": "popup", "minutes": 10 }],
+  "nextSyncToken": "CPDAlvWDx4gDEPDAlvWDx4gDGAUggICA",
+  "items": [
+    {
+      "kind": "calendar#event",
+      "etag": "\"3456789012345685\"",
+      "id": "libshift_20261005T200000Z",
+      "status": "confirmed",
+      "summary": "Library Shift",
+      "location": "Main Library",
+      "creator": { "email": "student@example.edu", "self": true },
+      "organizer": { "email": "student@example.edu", "self": true },
+      "start": { "dateTime": "2026-10-05T15:00:00-05:00", "timeZone": "America/Chicago" },
+      "end": { "dateTime": "2026-10-05T18:00:00-05:00", "timeZone": "America/Chicago" },
+      "recurringEventId": "libshift",
+      "iCalUID": "libshift@google.com",
+      "eventType": "default"
+    }
+  ]
+}

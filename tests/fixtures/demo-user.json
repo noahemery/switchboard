@@ -1,0 +1,55 @@
+{
+  "user": {
+    "name": "Demo Student",
+    "email": "demo@example.com"
+  },
+  "settings": {
+    "tz": "America/Chicago",
+    "wake": "07:00",
+    "bedTarget": "23:00",
+    "dayEnd": "22:00",
+    "drive": "steady",
+    "areas": [
+      {
+        "key": "school",
+        "label": "School"
+      },
+      {
+        "key": "work",
+        "label": "Work"
+      },
+      {
+        "key": "clubs",
+        "label": "Clubs"
+      },
+      {
+        "key": "personal",
+        "label": "Personal"
+      }
+    ],
+    "rules": ["Eat lunch between 11:30 and 13:30."],
+    "priorities": ["Grades first, then work, then clubs."],
+    "reading": {
+      "kind": "off"
+    },
+    "nudges": false,
+    "nutrition": {
+      "units": "us",
+      "sex": "other",
+      "birthYear": 2005,
+      "heightCm": 175,
+      "weightKg": 75,
+      "goal": "recomp",
+      "activity": "some",
+      "trainingDays": [1, 2, 4, 5],
+      "trainingKcal": 300,
+      "custom": null
+    }
+  },
+  "resumeNotes": [
+    {
+      "area": "school",
+      "note": "Problem set 6: stopped at question 4."
+    }
+  ]
+}

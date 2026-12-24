@@ -1,0 +1,77 @@
+{
+  "date": "2026-10-09",
+  "user": { "name": "Sam" },
+  "settings": {
+    "tz": "America/Chicago",
+    "wake": "07:30",
+    "bedTarget": "23:30",
+    "dayEnd": "22:00",
+    "drive": "steady",
+    "areas": [
+      { "key": "school", "label": "School" },
+      { "key": "work", "label": "Work" },
+      { "key": "clubs", "label": "Clubs" },
+      { "key": "personal", "label": "Personal" }
+    ],
+    "rules": ["Eat lunch between 11:30 and 13:30.", "Fridays are light: leave the evening free."],
+    "priorities": ["Grades first, then work, then clubs."],
+    "reading": { "kind": "off" }
+  },
+  "events": [
+    {
+      "id": "evt-seminar",
+      "title": "First-Year Seminar",
+      "start": "2026-10-09T15:00:00Z",
+      "end": "2026-10-09T15:50:00Z",
+      "allDay": false,
+      "location": "Humanities 104"
+    },
+    {
+      "id": "evt-fall-break",
+      "title": "Fall Break starts",
+      "start": "2026-10-09T05:00:00Z",
+      "end": "2026-10-10T05:00:00Z",
+      "allDay": true
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "evt-chem-exam",
+      "title": "Chemistry Midterm",
+      "start": "2026-10-15T16:00:00Z",
+      "end": "2026-10-15T17:15:00Z",
+      "allDay": false
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-pset",
+      "title": "Calculus problem set 6",
+      "area": "school",
+      "estimateMin": 90,
+      "due": "2026-10-12",
+      "high": true,
+      "kind": "work"
+    },
+    {
+      "id": "task-lab",
+      "title": "Chemistry lab report draft",
+      "area": "school",
+      "estimateMin": 60,
+      "due": null,
+      "high": false,
+      "kind": "work"
+    },
+    {
+      "id": "task-groceries",
+      "title": "Pick up groceries",
+      "area": "personal",
+      "estimateMin": 30,
+      "due": null,
+      "high": false,
+      "kind": "errand"
+    }
+  ],
+  "resumeNotes": [{ "area": "school", "note": "Problem set 6: stopped at question 4." }],
+  "history": []
+}

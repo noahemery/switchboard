@@ -1,0 +1,1 @@
+ALTER TABLE "settings" ADD COLUMN "gap_asked" text[] DEFAULT '{}'::text[] NOT NULL;

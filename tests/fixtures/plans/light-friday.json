@@ -1,0 +1,81 @@
+{
+  "headline": "One class, then fall break starts. Finish the problem set early and keep the evening free.",
+  "top3": ["Calculus problem set 6", "Chemistry lab report draft", "Pick up groceries"],
+  "blocks": [
+    {
+      "start": "07:30",
+      "end": "08:00",
+      "title": "Wake up and breakfast",
+      "area": "meal",
+      "kind": "meal",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "08:00",
+      "end": "09:30",
+      "title": "Calculus problem set 6",
+      "area": "school",
+      "kind": "task",
+      "taskId": "task-pset",
+      "reason": "Pick up at question 4 while the morning is quiet."
+    },
+    {
+      "start": "09:40",
+      "end": "09:55",
+      "title": "Walk to Humanities",
+      "area": "travel",
+      "kind": "travel",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "10:00",
+      "end": "10:50",
+      "title": "First-Year Seminar",
+      "area": "school",
+      "kind": "fixed",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "11:00",
+      "end": "12:00",
+      "title": "Chemistry lab report draft",
+      "area": "school",
+      "kind": "task",
+      "taskId": "task-lab",
+      "reason": "Gets ahead of the midterm next week."
+    },
+    {
+      "start": "12:00",
+      "end": "12:45",
+      "title": "Lunch",
+      "area": "meal",
+      "kind": "meal",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "13:30",
+      "end": "14:00",
+      "title": "Pick up groceries",
+      "area": "personal",
+      "kind": "errand",
+      "taskId": "task-groceries",
+      "reason": "Before the weekend crowd."
+    },
+    {
+      "start": "14:00",
+      "end": "15:00",
+      "title": "Buffer",
+      "area": "personal",
+      "kind": "buffer",
+      "taskId": null,
+      "reason": "Fridays are light."
+    }
+  ],
+  "headsUp": ["Chemistry Midterm is next Thursday."],
+  "learned": ["No history yet, so this is a normal light day."],
+  "reading": null
+}

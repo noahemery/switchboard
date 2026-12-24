@@ -1,0 +1,48 @@
+{
+  "kind": "calendar#calendarList",
+  "etag": "\"p33k9vq2m8ue8o0g\"",
+  "nextPageToken": "EjsKOWNsdWJz",
+  "items": [
+    {
+      "kind": "calendar#calendarListEntry",
+      "etag": "\"1727900000000000\"",
+      "id": "clubs.student@group.calendar.google.com",
+      "summary": "Robotics Club",
+      "summaryOverride": "Clubs",
+      "timeZone": "America/Chicago",
+      "colorId": "10",
+      "backgroundColor": "#0b8043",
+      "foregroundColor": "#ffffff",
+      "selected": true,
+      "accessRole": "reader",
+      "defaultReminders": [],
+      "conferenceProperties": { "allowedConferenceSolutionTypes": ["hangoutsMeet"] }
+    },
+    {
+      "kind": "calendar#calendarListEntry",
+      "etag": "\"1727900000000001\"",
+      "id": "student@example.edu",
+      "summary": "student@example.edu",
+      "timeZone": "America/Chicago",
+      "colorId": "14",
+      "backgroundColor": "#4285f4",
+      "foregroundColor": "#000000",
+      "selected": true,
+      "accessRole": "owner",
+      "defaultReminders": [{ "method": "popup", "minutes": 10 }],
+      "primary": true
+    },
+    {
+      "kind": "calendar#calendarListEntry",
+      "etag": "\"1727900000000002\"",
+      "id": "old.project@group.calendar.google.com",
+      "summary": "Old Project",
+      "timeZone": "America/Chicago",
+      "backgroundColor": "#9e69af",
+      "foregroundColor": "#000000",
+      "hidden": true,
+      "accessRole": "owner",
+      "defaultReminders": []
+    }
+  ]
+}

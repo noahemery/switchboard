@@ -1,0 +1,14 @@
+{
+  "name": "demo-light-friday",
+  "description": "Light day with one class.",
+  "tz": "America/Chicago",
+  "events": [
+    {
+      "id": "evt-seminar",
+      "title": "First-Year Seminar",
+      "start": "10:00",
+      "end": "10:50",
+      "location": "Humanities 104"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "headline": "Short sleep, so a trimmed gym, BIO 210 in the morning, Acme all afternoon, and quiz prep tonight.",
+  "top3": ["CHE 230 quiz prep", "BIO 210 homework 5", "Internship applications (two)"],
+  "blocks": [
+    {
+      "start": "06:00",
+      "end": "06:20",
+      "title": "Wake Up + Daily Verse",
+      "area": "personal",
+      "kind": "routine",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "06:30",
+      "end": "07:15",
+      "title": "Gym (short)",
+      "area": "gym",
+      "kind": "routine",
+      "taskId": null,
+      "reason": "Under 6h of sleep, so 45 minutes today."
+    },
+    {
+      "start": "07:20",
+      "end": "07:50",
+      "title": "Breakfast",
+      "area": "meal",
+      "kind": "meal",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "07:50",
+      "end": "09:20",
+      "title": "BIO 210 homework 5",
+      "area": "school",
+      "kind": "task",
+      "taskId": "t-bio210-hw5",
+      "reason": "Pick up at question 4 while you are fresh."
+    },
+    {
+      "start": "09:10",
+      "end": "09:30",
+      "title": "Walk to Science Hall",
+      "area": "travel",
+      "kind": "travel",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "09:30",
+      "end": "10:45",
+      "title": "BIO 210",
+      "area": "school",
+      "kind": "fixed",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "10:45",
+      "end": "11:05",
+      "title": "Walk home",
+      "area": "travel",
+      "kind": "travel",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "11:05",
+      "end": "11:40",
+      "title": "CHE 230 quiz prep",
+      "area": "school",
+      "kind": "task",
+      "taskId": "t-che230-quiz",
+      "reason": "Quiz is tomorrow; first pass before work."
+    },
+    {
+      "start": "11:40",
+      "end": "12:00",
+      "title": "Cook quick lunch",
+      "area": "meal",
+      "kind": "meal",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "12:00",
+      "end": "12:30",
+      "title": "Drive to Acme",
+      "area": "travel",
+      "kind": "travel",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "12:30",
+      "end": "17:30",
+      "title": "Acme",
+      "area": "Acme",
+      "kind": "fixed",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "17:30",
+      "end": "18:00",
+      "title": "Drive home",
+      "area": "travel",
+      "kind": "travel",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "18:00",
+      "end": "18:35",
+      "title": "Dinner",
+      "area": "meal",
+      "kind": "meal",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "18:40",
+      "end": "18:55",
+      "title": "Walk to Engineering",
+      "area": "travel",
+      "kind": "travel",
+      "taskId": "t-walk",
+      "reason": ""
+    },
+    {
+      "start": "20:10",
+      "end": "21:10",
+      "title": "CHE 230 quiz prep",
+      "area": "school",
+      "kind": "task",
+      "taskId": "t-che230-quiz",
+      "reason": "Second pass the night before, as your rules say."
+    },
+    {
+      "start": "21:15",
+      "end": "22:00",
+      "title": "Internship applications (two)",
+      "area": "internships",
+      "kind": "task",
+      "taskId": "t-intern-apps",
+      "reason": "Skipped twice in the evening, so it is shorter than usual."
+    },
+    {
+      "start": "22:00",
+      "end": "22:30",
+      "title": "Wind down",
+      "area": "personal",
+      "kind": "buffer",
+      "taskId": null,
+      "reason": "Lights out by 10:30 after a short night."
+    }
+  ],
+  "headsUp": [
+    "CHE 230 Quiz 6 is tomorrow at 10:00.",
+    "BIO 210 Exam 2 is next Tuesday; start spreading prep this weekend.",
+    "Saturday's football game still says TBA."
+  ],
+  "learned": [
+    "Internship applications were skipped twice in the evening, so the block is shorter.",
+    "Slept 5.7h with BioCharge 44, so the gym is 45 minutes and bedtime is earlier."
+  ],
+  "reading": {
+    "reference": "James 1:5-8",
+    "text": "But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach; and it will be given to him. But let him ask in faith, without any doubting, for he who doubts is like a wave of the sea, driven by the wind and tossed. For let that man not think that he will receive anything from the Lord. He is a double-minded man, unstable in all his ways.",
+    "explanation": "James says to ask God for wisdom plainly and expect an answer. Doubt splits your attention like a wave pushed around by wind. Pick a direction and commit to it."
+  }
+}

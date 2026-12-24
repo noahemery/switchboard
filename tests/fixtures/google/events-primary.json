@@ -1,0 +1,119 @@
+{
+  "kind": "calendar#events",
+  "etag": "\"p32o9ngmk8ue8o0g\"",
+  "summary": "student@example.edu",
+  "description": "",
+  "updated": "2026-10-03T14:12:09.481Z",
+  "timeZone": "America/Chicago",
+  "accessRole": "owner",
+  "defaultReminders": [{ "method": "popup", "minutes": 10 }],
+  "nextPageToken": "CigKGjRzN2Q",
+  "items": [
+    {
+      "kind": "calendar#event",
+      "etag": "\"3456789012345678\"",
+      "id": "5p1c6f0h9q8r7s6t5u4v3w2x1y",
+      "status": "confirmed",
+      "htmlLink": "https://www.google.com/calendar/event?eid=NXAx",
+      "created": "2026-08-20T16:00:00.000Z",
+      "updated": "2026-08-20T16:00:00.000Z",
+      "summary": "Midterm Week",
+      "creator": { "email": "student@example.edu", "self": true },
+      "organizer": { "email": "student@example.edu", "self": true },
+      "start": { "date": "2026-10-04" },
+      "end": { "date": "2026-10-09" },
+      "transparency": "transparent",
+      "iCalUID": "5p1c6f0h9q8r7s6t5u4v3w2x1y@google.com",
+      "sequence": 0,
+      "eventType": "default"
+    },
+    {
+      "kind": "calendar#event",
+      "etag": "\"3456789012345679\"",
+      "id": "wl7k2m9n4p_20261005",
+      "status": "confirmed",
+      "summary": "Home",
+      "creator": { "email": "student@example.edu", "self": true },
+      "organizer": { "email": "student@example.edu", "self": true },
+      "start": { "date": "2026-10-05" },
+      "end": { "date": "2026-10-06" },
+      "transparency": "transparent",
+      "visibility": "public",
+      "iCalUID": "wl7k2m9n4p@google.com",
+      "eventType": "workingLocation",
+      "workingLocationProperties": { "type": "homeOffice", "homeOffice": {} }
+    },
+    {
+      "kind": "calendar#event",
+      "etag": "\"3456789012345680\"",
+      "id": "careerfair2026",
+      "status": "confirmed",
+      "summary": "Fall Career Fair",
+      "location": "Student Center Ballroom",
+      "creator": { "email": "careers@example.edu" },
+      "organizer": { "email": "careers@example.edu" },
+      "start": { "date": "2026-10-05" },
+      "end": { "date": "2026-10-06" },
+      "iCalUID": "careerfair2026@example.edu",
+      "eventType": "default"
+    },
+    {
+      "kind": "calendar#event",
+      "etag": "\"3456789012345681\"",
+      "id": "calc2mwf_20261005T140000Z",
+      "status": "confirmed",
+      "summary": "Calculus II",
+      "location": "Math Building 110",
+      "creator": { "email": "student@example.edu", "self": true },
+      "organizer": { "email": "student@example.edu", "self": true },
+      "start": { "dateTime": "2026-10-05T09:00:00-05:00", "timeZone": "America/Chicago" },
+      "end": { "dateTime": "2026-10-05T09:50:00-05:00", "timeZone": "America/Chicago" },
+      "recurringEventId": "calc2mwf",
+      "originalStartTime": {
+        "dateTime": "2026-10-05T09:00:00-05:00",
+        "timeZone": "America/Chicago"
+      },
+      "iCalUID": "calc2mwf@google.com",
+      "eventType": "default"
+    },
+    {
+      "kind": "calendar#event",
+      "etag": "\"3456789012345682\"",
+      "id": "studygroup_20261005T160000Z",
+      "status": "confirmed",
+      "summary": "Optional Study Group",
+      "creator": { "email": "classmate@example.edu" },
+      "organizer": { "email": "classmate@example.edu" },
+      "start": { "dateTime": "2026-10-05T11:00:00-05:00", "timeZone": "America/Chicago" },
+      "end": { "dateTime": "2026-10-05T12:00:00-05:00", "timeZone": "America/Chicago" },
+      "attendees": [
+        { "email": "classmate@example.edu", "organizer": true, "responseStatus": "accepted" },
+        { "email": "student@example.edu", "self": true, "responseStatus": "declined" }
+      ],
+      "iCalUID": "studygroup@google.com",
+      "eventType": "default"
+    },
+    {
+      "kind": "calendar#event",
+      "etag": "\"3456789012345683\"",
+      "id": "chem_lab_20261005T180000Z",
+      "status": "cancelled",
+      "recurringEventId": "chem_lab",
+      "originalStartTime": {
+        "dateTime": "2026-10-05T13:00:00-05:00",
+        "timeZone": "America/Chicago"
+      }
+    },
+    {
+      "kind": "calendar#event",
+      "etag": "\"3456789012345684\"",
+      "id": "privateappt1",
+      "status": "confirmed",
+      "visibility": "private",
+      "start": { "dateTime": "2026-10-05T19:00:00Z" },
+      "end": { "dateTime": "2026-10-05T20:00:00Z" },
+      "iCalUID": "privateappt1@google.com",
+      "eventType": "default"
+    }
+  ]
+}

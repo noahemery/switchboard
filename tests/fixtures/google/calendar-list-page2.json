@@ -1,0 +1,21 @@
+{
+  "kind": "calendar#calendarList",
+  "etag": "\"p33k9vq2m8ue8o0h\"",
+  "nextSyncToken": "CKCYs7Kc0YgDEhRzdHVkZW50QGV4YW1wbGUuZWR1",
+  "items": [
+    {
+      "kind": "calendar#calendarListEntry",
+      "etag": "\"1727900000000003\"",
+      "id": "en.usa#holiday@group.v.calendar.google.com",
+      "summary": "Holidays in United States",
+      "description": "Holidays and Observances in United States",
+      "timeZone": "America/Chicago",
+      "colorId": "8",
+      "backgroundColor": "#16a765",
+      "foregroundColor": "#000000",
+      "selected": true,
+      "accessRole": "reader",
+      "defaultReminders": []
+    }
+  ]
+}

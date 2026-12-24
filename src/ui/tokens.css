@@ -1,0 +1,110 @@
+/* Design tokens ported from v4. Light by default, dark via OS or data-theme. */
+:root {
+  --bg: #f3f5f8;
+  --surface: #ffffff;
+  --sunk: #e9edf3;
+  --ink: #14213d;
+  --muted: #5f6878;
+  --line: #dce1ea;
+  /* Borders on controls (checkboxes, inputs) need 3:1 against the page. */
+  --control-line: #838da0;
+  --accent: #0033a0;
+  --accent-ink: #ffffff;
+  --accent-soft: #e7edfa;
+  /* Selected segment and other raised controls. */
+  --raised: #ffffff;
+  --dawn: #c9731a;
+  /* Dawn as small text: 4.7:1 on the page background. */
+  --dawn-ink: #a35a0c;
+  --dawn-soft: #fbf1e6;
+  --done: #3f7a47;
+  --warn: #b4442f;
+  --warn-soft: #fbece9;
+  --school: #0033a0;
+  --work: #7a4fb5;
+  --clubs: #b26a0b;
+  --personal: #2f7f77;
+  --intramurals: #b4442f;
+  --exams: #a3245b;
+  --other: #6b7385;
+  --sans:
+    "Schibsted Grotesk Variable", "Schibsted Grotesk", -apple-system, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+  --serif: "Newsreader Variable", "Newsreader", Georgia, "Times New Roman", serif;
+  --shadow: 0 12px 40px rgba(20, 33, 61, 0.18);
+  --shadow-card: 0 1px 2px rgba(20, 33, 61, 0.05), 0 2px 10px rgba(20, 33, 61, 0.04);
+  --scrim: rgba(10, 16, 30, 0.45);
+  --tabbar-bg: rgba(255, 255, 255, 0.88);
+
+  /* Shape and rhythm. */
+  --r-s: 10px;
+  --r: 14px;
+  --r-l: 18px;
+  --tap: 44px;
+  --gutter: 18px;
+  --tabbar-h: 56px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-t: env(safe-area-inset-top, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1626;
+    --surface: #162136;
+    --sunk: #111b2e;
+    --ink: #e6eaf2;
+    --muted: #98a2b6;
+    --line: #26324a;
+    --control-line: #66748f;
+    --accent: #7ea2ff;
+    --accent-ink: #0e1626;
+    --accent-soft: #1a2a4d;
+    --raised: #2a3858;
+    --dawn: #f2a541;
+    --dawn-ink: #f2a541;
+    --dawn-soft: #2a2316;
+    --done: #7db884;
+    --warn: #f07b63;
+    --warn-soft: #2e1c1d;
+    --school: #7ea2ff;
+    --work: #b79be6;
+    --clubs: #f2b45a;
+    --personal: #6cc3b9;
+    --intramurals: #f07b63;
+    --exams: #f28db5;
+    --other: #98a2b6;
+    --shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+    --shadow-card: none;
+    --scrim: rgba(0, 0, 0, 0.6);
+    --tabbar-bg: rgba(22, 33, 54, 0.9);
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1626;
+  --surface: #162136;
+  --sunk: #111b2e;
+  --ink: #e6eaf2;
+  --muted: #98a2b6;
+  --line: #26324a;
+  --control-line: #66748f;
+  --accent: #7ea2ff;
+  --accent-ink: #0e1626;
+  --accent-soft: #1a2a4d;
+  --raised: #2a3858;
+  --dawn: #f2a541;
+  --dawn-ink: #f2a541;
+  --dawn-soft: #2a2316;
+  --done: #7db884;
+  --warn: #f07b63;
+  --warn-soft: #2e1c1d;
+  --school: #7ea2ff;
+  --work: #b79be6;
+  --clubs: #f2b45a;
+  --personal: #6cc3b9;
+  --intramurals: #f07b63;
+  --exams: #f28db5;
+  --other: #98a2b6;
+  --shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+  --shadow-card: none;
+  --scrim: rgba(0, 0, 0, 0.6);
+  --tabbar-bg: rgba(22, 33, 54, 0.9);
+}

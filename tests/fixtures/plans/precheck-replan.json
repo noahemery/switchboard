@@ -1,0 +1,93 @@
+{
+  "headline": "PreCheck moves to Staples after the other two stops.",
+  "top3": ["Pick up prescriptions", "Get PreCheck at Staples", "Get gas"],
+  "blocks": [
+    {
+      "start": "13:05",
+      "end": "13:15",
+      "title": "Drive to Foodway Elm",
+      "area": "travel",
+      "kind": "travel",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "13:15",
+      "end": "13:30",
+      "title": "Pick up prescriptions",
+      "area": "personal",
+      "kind": "errand",
+      "taskId": "20000000-0000-4000-8000-000000000002",
+      "reason": "Closest stop from the UPS Store.",
+      "placeId": "10000000-0000-4000-8000-000000000004"
+    },
+    {
+      "start": "13:30",
+      "end": "13:40",
+      "title": "Drive to Staples",
+      "area": "travel",
+      "kind": "travel",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "13:40",
+      "end": "14:10",
+      "title": "Get PreCheck",
+      "area": "personal",
+      "kind": "errand",
+      "taskId": "20000000-0000-4000-8000-000000000001",
+      "reason": "Backup place since the UPS Store could not do it.",
+      "placeId": "10000000-0000-4000-8000-000000000003"
+    },
+    {
+      "start": "14:10",
+      "end": "14:20",
+      "title": "Drive to Foodway Oakwood",
+      "area": "travel",
+      "kind": "travel",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "14:20",
+      "end": "14:30",
+      "title": "Get gas",
+      "area": "personal",
+      "kind": "errand",
+      "taskId": "20000000-0000-4000-8000-000000000003",
+      "reason": "This Foodway has fuel pumps.",
+      "placeId": "10000000-0000-4000-8000-000000000005"
+    },
+    {
+      "start": "14:30",
+      "end": "14:45",
+      "title": "Drive home",
+      "area": "travel",
+      "kind": "travel",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "15:00",
+      "end": "16:00",
+      "title": "BIO 210 homework, part two",
+      "area": "school",
+      "kind": "task",
+      "taskId": "20000000-0000-4000-8000-000000000004",
+      "reason": ""
+    },
+    {
+      "start": "18:00",
+      "end": "18:45",
+      "title": "Dinner",
+      "area": "meal",
+      "kind": "meal",
+      "taskId": null,
+      "reason": ""
+    }
+  ],
+  "headsUp": [],
+  "learned": ["Moved PreCheck to Staples, the backup you gave."],
+  "reading": null
+}

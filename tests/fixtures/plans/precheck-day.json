@@ -1,0 +1,138 @@
+{
+  "headline": "Classes this morning, then one errand run after lunch.",
+  "top3": ["Get PreCheck", "Pick up prescriptions before the pharmacy closes", "BIO 210 homework"],
+  "blocks": [
+    {
+      "start": "07:00",
+      "end": "07:45",
+      "title": "Wake up and breakfast",
+      "area": "personal",
+      "kind": "routine",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "07:45",
+      "end": "08:45",
+      "title": "BIO 210 homework",
+      "area": "school",
+      "kind": "task",
+      "taskId": "20000000-0000-4000-8000-000000000004",
+      "reason": "Before class while you are fresh."
+    },
+    {
+      "start": "09:00",
+      "end": "10:15",
+      "title": "BIO 210",
+      "area": "school",
+      "kind": "fixed",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "11:00",
+      "end": "12:15",
+      "title": "CHE 230",
+      "area": "school",
+      "kind": "fixed",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "12:15",
+      "end": "12:45",
+      "title": "Lunch",
+      "area": "meal",
+      "kind": "meal",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "12:45",
+      "end": "12:55",
+      "title": "Drive to the UPS Store",
+      "area": "travel",
+      "kind": "travel",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "12:55",
+      "end": "13:25",
+      "title": "Get PreCheck",
+      "area": "personal",
+      "kind": "errand",
+      "taskId": "20000000-0000-4000-8000-000000000001",
+      "reason": "First stop, closest to home.",
+      "placeId": "10000000-0000-4000-8000-000000000002"
+    },
+    {
+      "start": "13:25",
+      "end": "13:35",
+      "title": "Drive to Foodway Elm",
+      "area": "travel",
+      "kind": "travel",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "13:35",
+      "end": "13:50",
+      "title": "Pick up prescriptions",
+      "area": "personal",
+      "kind": "errand",
+      "taskId": "20000000-0000-4000-8000-000000000002",
+      "reason": "Pharmacy closes at 7.",
+      "placeId": "10000000-0000-4000-8000-000000000004"
+    },
+    {
+      "start": "13:50",
+      "end": "14:05",
+      "title": "Drive to Foodway Oakwood",
+      "area": "travel",
+      "kind": "travel",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "14:05",
+      "end": "14:15",
+      "title": "Get gas",
+      "area": "personal",
+      "kind": "errand",
+      "taskId": "20000000-0000-4000-8000-000000000003",
+      "reason": "This Foodway has fuel pumps.",
+      "placeId": "10000000-0000-4000-8000-000000000005"
+    },
+    {
+      "start": "14:15",
+      "end": "14:30",
+      "title": "Drive home",
+      "area": "travel",
+      "kind": "travel",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "15:00",
+      "end": "16:00",
+      "title": "BIO 210 homework, part two",
+      "area": "school",
+      "kind": "task",
+      "taskId": "20000000-0000-4000-8000-000000000004",
+      "reason": "Finish the set."
+    },
+    {
+      "start": "18:00",
+      "end": "18:45",
+      "title": "Dinner",
+      "area": "meal",
+      "kind": "meal",
+      "taskId": null,
+      "reason": ""
+    }
+  ],
+  "headsUp": ["If the UPS Store cannot do PreCheck, Staples is the backup."],
+  "learned": [],
+  "reading": null
+}

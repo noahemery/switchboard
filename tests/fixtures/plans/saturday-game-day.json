@@ -1,0 +1,121 @@
+{
+  "headline": "Game day: shop session in the morning, then football. Get BIO 210 work in before you leave.",
+  "top3": ["BIO 210 homework 5", "Robotics Team shop session", "State vs. Tech"],
+  "blocks": [
+    {
+      "start": "07:30",
+      "end": "08:00",
+      "title": "Wake Up + Daily Verse",
+      "area": "personal",
+      "kind": "routine",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "08:00",
+      "end": "08:30",
+      "title": "Breakfast",
+      "area": "meal",
+      "kind": "meal",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "08:30",
+      "end": "09:40",
+      "title": "BIO 210 homework 5",
+      "area": "school",
+      "kind": "task",
+      "taskId": "t-bio210-hw5",
+      "reason": "Exam 2 is Tuesday; hardest work first, like yesterday's experiment."
+    },
+    {
+      "start": "09:40",
+      "end": "10:00",
+      "title": "Drive to Engineering",
+      "area": "travel",
+      "kind": "travel",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "10:00",
+      "end": "12:00",
+      "title": "Robotics Team shop session",
+      "area": "Robotics Team",
+      "kind": "fixed",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "12:00",
+      "end": "12:45",
+      "title": "Lunch",
+      "area": "meal",
+      "kind": "meal",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "12:45",
+      "end": "13:30",
+      "title": "Robotics Team sponsor email draft",
+      "area": "robotics-team",
+      "kind": "work",
+      "taskId": "t-robotics-sponsors",
+      "reason": "Fresh off the shop session."
+    },
+    {
+      "start": "13:30",
+      "end": "14:30",
+      "title": "Watch ART 105 lectures at 2x",
+      "area": "school",
+      "kind": "task",
+      "taskId": "t-art105-lec",
+      "reason": "Light work before the game."
+    },
+    {
+      "start": "14:45",
+      "end": "15:15",
+      "title": "Walk to the stadium",
+      "area": "travel",
+      "kind": "travel",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "15:30",
+      "end": "19:00",
+      "title": "State vs. Tech kickoff",
+      "area": "personal",
+      "kind": "fixed",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "19:15",
+      "end": "20:00",
+      "title": "Dinner",
+      "area": "meal",
+      "kind": "meal",
+      "taskId": null,
+      "reason": ""
+    },
+    {
+      "start": "20:00",
+      "end": "23:30",
+      "title": "Free evening",
+      "area": "personal",
+      "kind": "break",
+      "taskId": null,
+      "reason": ""
+    }
+  ],
+  "headsUp": ["BIO 210 Exam 2 is Tuesday. Spread prep across Sunday and Monday."],
+  "learned": ["Yesterday's experiment was hardest work before lunch, so BIO 210 is first."],
+  "reading": {
+    "reference": "James 1:9-11",
+    "text": "But let the brother in humble circumstances glory in his high position; and the rich, in that he is made humble, because like the flower in the grass, he will pass away. For the sun arises with the scorching wind, and withers the grass; and the flower in it falls, and the beauty of its appearance perishes. So also will the rich man fade away in his pursuits.",
+    "explanation": "James says status does not last. What you have today fades like grass in the sun. Hold it loosely and put weight on what lasts."
+  }
+}

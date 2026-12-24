@@ -1,0 +1,106 @@
+{
+  "user": {
+    "name": "Riley",
+    "about": "A college junior (biology major, art minor), an intern at Acme, on the Robotics Team, and in the Chess, Film, and Cloud Clubs."
+  },
+  "settings": {
+    "tz": "America/New_York",
+    "wake": "06:00",
+    "bedTarget": "22:30",
+    "dayEnd": "23:00",
+    "drive": "ambitious",
+    "areas": [
+      { "key": "school", "label": "School" },
+      { "key": "acme", "label": "Acme" },
+      { "key": "robotics-team", "label": "Robotics Team" },
+      { "key": "chess-club", "label": "Chess Club" },
+      { "key": "film-club", "label": "Film Club" },
+      { "key": "cloud-club", "label": "Cloud Club" },
+      { "key": "internships", "label": "Internships" },
+      { "key": "business", "label": "Business" },
+      { "key": "personal", "label": "Personal" },
+      { "key": "gym", "label": "Gym" },
+      { "key": "exams", "label": "Exams" },
+      { "key": "inbox", "label": "Inbox" }
+    ],
+    "rules": [
+      "Weekdays: wake 6:00, morning run 6:30-7:15. After a night under 6h, shorten the run or move it and say so. Friday's run is the most skippable.",
+      "Travel: walking between campus buildings ~5 min, home to campus 10 min, anywhere to or from work ~20 min by bus. Add travel as its own blocks when locations change.",
+      "Meals: breakfast after the run, lunch, dinner. Monday dinner must happen before 5 PM (rehearsal 5-7). On work days, pack lunch the night before.",
+      "Exams calendar events are top priority: spread prep across the 3-5 days before each exam, never cram the night before. CHE 230 has a quiz most weeks: prep the evening before.",
+      "BIO 210 is the hard class; ART 105 is lighter (watch lectures at 2x).",
+      "Saturday: home games are fixed when State plays (kickoff may say TBA). Sunday: volunteering 10:00-11:10."
+    ],
+    "priorities": [
+      "studying and catching up in classes",
+      "internship applications, at least two 45-min blocks a week because deadlines are real",
+      "exercise and sleep",
+      "clubs, once schoolwork is on track"
+    ],
+    "reading": { "kind": "bible", "book": "James", "lastRef": "James 1:1-4" }
+  },
+  "tasks": [
+    {
+      "id": "t-bio210-hw5",
+      "title": "BIO 210 homework 5",
+      "area": "school",
+      "estimateMin": 120,
+      "due": "2026-10-08",
+      "high": true,
+      "kind": "work"
+    },
+    {
+      "id": "t-che230-quiz",
+      "title": "CHE 230 quiz prep",
+      "area": "school",
+      "estimateMin": 90,
+      "due": "2026-10-07",
+      "high": true,
+      "kind": "work"
+    },
+    {
+      "id": "t-art105-lec",
+      "title": "Watch ART 105 lectures at 2x",
+      "area": "school",
+      "estimateMin": 45,
+      "due": null,
+      "high": false,
+      "kind": "work"
+    },
+    {
+      "id": "t-intern-apps",
+      "title": "Internship applications (two)",
+      "area": "internships",
+      "estimateMin": 45,
+      "due": null,
+      "high": false,
+      "kind": "work",
+      "note": "Deadlines are real. Two 45-min blocks a week."
+    },
+    {
+      "id": "t-robotics-sponsors",
+      "title": "Robotics Team sponsor email draft",
+      "area": "robotics-team",
+      "estimateMin": 40,
+      "due": "2026-10-12",
+      "high": false,
+      "kind": "work"
+    },
+    {
+      "id": "t-groceries",
+      "title": "Grocery run",
+      "area": "personal",
+      "estimateMin": 40,
+      "due": null,
+      "high": false,
+      "kind": "errand"
+    }
+  ],
+  "resumeNotes": [
+    { "area": "school", "note": "BIO 210 HW5: finished 1-3, stuck on 4." },
+    {
+      "area": "robotics-team",
+      "note": "Sponsor list is in the shared drive; two replies so far."
+    }
+  ]
+}

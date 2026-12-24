@@ -1,0 +1,34 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# env (keep the example)
+.env*
+!.env.example
+
+# logs
+npm-debug.log*
+*.log
+
+# testing
+coverage/
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# misc
+.DS_Store
+Thumbs.db
+.vercel
+
+# mock-mode data
+.data/
+
+# Copied from node_modules by scripts/copy-wasm.mjs
+/public/vendor/

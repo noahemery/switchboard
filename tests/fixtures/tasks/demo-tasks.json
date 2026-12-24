@@ -1,0 +1,29 @@
+[
+  {
+    "id": "task-pset",
+    "title": "Calculus problem set 6",
+    "area": "school",
+    "estimateMin": 90,
+    "due": null,
+    "high": true,
+    "kind": "work"
+  },
+  {
+    "id": "task-lab",
+    "title": "Chemistry lab report draft",
+    "area": "school",
+    "estimateMin": 60,
+    "due": null,
+    "high": false,
+    "kind": "work"
+  },
+  {
+    "id": "task-groceries",
+    "title": "Pick up groceries",
+    "area": "personal",
+    "estimateMin": 30,
+    "due": null,
+    "high": false,
+    "kind": "errand"
+  }
+]

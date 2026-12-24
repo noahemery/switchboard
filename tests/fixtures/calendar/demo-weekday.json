@@ -1,0 +1,36 @@
+{
+  "name": "demo-weekday",
+  "description": "Generic student weekday for Demo Student: classes, a work shift, and a club meeting.",
+  "tz": "America/Chicago",
+  "events": [
+    {
+      "id": "evt-calc",
+      "title": "Calculus II",
+      "start": "09:00",
+      "end": "09:50",
+      "location": "Math Building 110"
+    },
+    {
+      "id": "evt-chem",
+      "title": "Chemistry Lecture",
+      "start": "11:00",
+      "end": "12:15",
+      "location": "Science Hall 200"
+    },
+    {
+      "id": "evt-shift",
+      "title": "Library Shift",
+      "start": "14:00",
+      "end": "17:00",
+      "location": "Main Library"
+    },
+    {
+      "id": "evt-club",
+      "title": "Robotics Club",
+      "start": "19:00",
+      "end": "20:00",
+      "location": "Engineering Lab"
+    },
+    { "id": "evt-holiday", "title": "Campus Spirit Day", "allDay": true }
+  ]
+}

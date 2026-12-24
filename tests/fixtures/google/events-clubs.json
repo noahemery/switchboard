@@ -1,0 +1,31 @@
+{
+  "kind": "calendar#events",
+  "etag": "\"p32o9ngmk8ue8o0i\"",
+  "summary": "Robotics Club",
+  "updated": "2026-10-01T22:40:51.102Z",
+  "timeZone": "America/Chicago",
+  "accessRole": "reader",
+  "defaultReminders": [],
+  "nextSyncToken": "CMjb1fWDx4gDEMjb1fWDx4gDGAUggICA",
+  "items": [
+    {
+      "kind": "calendar#event",
+      "etag": "\"3456789012345686\"",
+      "id": "robotics_20261005T233000Z",
+      "status": "confirmed",
+      "summary": "Robotics Club",
+      "location": "Engineering Lab 2",
+      "creator": { "email": "robotics@example.edu" },
+      "organizer": {
+        "email": "clubs.student@group.calendar.google.com",
+        "displayName": "Robotics Club",
+        "self": true
+      },
+      "start": { "dateTime": "2026-10-05T18:30:00-05:00", "timeZone": "America/Chicago" },
+      "end": { "dateTime": "2026-10-05T20:00:00-05:00", "timeZone": "America/Chicago" },
+      "recurringEventId": "robotics",
+      "iCalUID": "robotics@google.com",
+      "eventType": "default"
+    }
+  ]
+}
